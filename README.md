@@ -31,7 +31,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/07.%20학부연구생%20-%20웹캠%20PiPER%20원격조종"><img src="assets/thumbs/piper_webcam.png" width="100%" alt="웹캠으로 실물 로봇팔 원격조종"></a><br>
 <b><a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/07.%20학부연구생%20-%20웹캠%20PiPER%20원격조종">웹캠으로 실물 로봇팔 원격조종</a></b><br>
-<sub>손을 재서 연구실 PiPER 가 따라 집음<br><code>2026 학부연구생</code></sub>
+<sub>손을 재서 연구실 PiPER 가 따라 집음<br>12월: <a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/08.%20학부연구생%20-%20PiPER%20로봇팔%202대%20조종">두 손으로 로봇팔 두 대</a><br><code>2026 학부연구생</code></sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/01.%20광명테크%20인턴%20-%20배리어프리%20키오스크"><img src="assets/thumbs/kiosk.gif" width="100%" alt="배리어프리 키오스크 입력 장치"></a><br>
@@ -89,7 +89,7 @@
 
 | 언제 | 무엇을 |
 |:-:|---|
-| `2026.09 ~` | **계명대 LAB-1309 학부연구생**: 로봇팔 AI(SmolVLA) 작업 전환 연구, 실물 PiPER 웹캠 원격조종 |
+| `2026.09 ~` | **계명대 LAB-1309 학부연구생**: 로봇팔 AI(SmolVLA) 작업 전환 연구, 실물 PiPER 웹캠 원격조종, 두 손으로 PiPER 두 대 조종 (12월, 시뮬) |
 | `2026.08` | SW 파일럿 팀 프로젝트: TurtleBot3 자율주행 로봇 (ROS 2) |
 | `2026.07 ~ 09` | **(주)광명테크 인턴**: 손을 쓰기 어려운 분을 위한 키오스크 입력 장치 (웹캠으로 고개 · 입 인식) |
 | `2026.05` | 메디컬 머신러닝 대회: 수술 위험도 예측 AI |
