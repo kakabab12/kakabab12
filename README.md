@@ -46,9 +46,9 @@
 <sub>SLAM 지도 위 순찰 · ROS 2<br><code>2026 팀 프로젝트</code></sub>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/03.%20캡스톤%20-%20스마트팩토리%20비전검사"><img src="assets/thumbs/factory.png" width="100%" alt="스마트팩토리 비전 검사"></a><br>
+<a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/03.%20캡스톤%20-%20스마트팩토리%20비전검사"><img src="assets/thumbs/factory_cell.jpg" width="100%" alt="스마트팩토리 비전 검사"></a><br>
 <b><a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/03.%20캡스톤%20-%20스마트팩토리%20비전검사">스마트팩토리 비전 검사</a></b><br>
-<sub>카메라 2대 병렬 추론 → 로봇팔<br><code>2026 캡스톤</code></sub>
+<sub>카메라 2대로 색과 무게를 읽어 로봇팔이 쌓기<br><code>2026 캡스톤</code></sub>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/kakabab12/My_portfolio/tree/main/2026/04.%20메디컬%20머신러닝%20대회"><img src="assets/thumbs/medical.png" width="100%" alt="수술 위험도 예측 AI"></a><br>
@@ -89,12 +89,12 @@
 
 | 언제 | 무엇을 |
 |:-:|---|
-| `2026.09 ~` | **계명대 LAB-1309 학부연구생**: 로봇팔 AI(SmolVLA) 작업 전환 연구, 실물 PiPER 웹캠 원격조종, 두 손으로 PiPER 두 대 조종 (12월, 시뮬) |
+| `2026.09 ~` | **계명대 LAB-1309 학부연구생**: 로봇팔 AI(SmolVLA) 작업 전환 연구, 실물 PiPER 웹캠 원격조종, 두 손으로 PiPER 두 대 조종 (12월, 시뮬 두 대 · 실물 한 대) |
 | `2026.08` | SW 파일럿 팀 프로젝트: TurtleBot3 자율주행 로봇 (ROS 2) |
 | `2026.07 ~ 09` | **(주)광명테크 인턴**: 손을 쓰기 어려운 분을 위한 키오스크 입력 장치 (웹캠으로 고개 · 입 인식) |
 | `2026.05` | 메디컬 머신러닝 대회: 수술 위험도 예측 AI |
-| `2026 상반기` | 캡스톤 2단계: 스마트팩토리 비전 검사 (Jetson · TensorRT) |
-| `2025 2학기` | 캡스톤 1단계: 라즈베리파이 선별 시스템 (YOLOv8) |
+| `2026 상반기` | 캡스톤 2단계: 스마트팩토리 비전 검사 (Jetson · TensorRT, 실물 로봇팔 ACT) |
+| `2025 2학기` | 캡스톤 1단계: [라즈베리파이 선별 시스템](https://github.com/kakabab12/My_portfolio/blob/main/2025/01.%20캡스톤%20-%20라즈베리파이%20선별시스템/README.md#시연-영상) (YOLOv8, 로봇팔, 시연 영상 4편) |
 
 ## 논문
 
